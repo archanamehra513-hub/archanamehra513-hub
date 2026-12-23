@@ -1,3 +1,4 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:00C9FF&height=220&section=header&text=ARCHANA%20MEHRA&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=60&descSize=17)
 # 👋 Hi, I'm Archana Mehra!
 
 ### 💻 Python Developer | AI & Machine Learning Enthusiast | Web Developer
