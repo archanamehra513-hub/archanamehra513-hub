@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👋 Hi, I'm Archana Mehra!
 
-<!--
-**archanamehra513-hub/archanamehra513-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Python Developer | AI & Machine Learning Enthusiast | Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about building practical technology solutions using Python, Artificial Intelligence, Machine Learning, and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new technologies, solving problems, and transforming ideas into real-world applications.
+
+---
+
+### 🚀 About Me
+
+- 💻 Interested in Python Development and Artificial Intelligence.
+- 🤖 Exploring AI, Machine Learning and Automation.
+- 🌐 Building interactive web applications.
+- 📚 Continuously learning and improving my technical skills.
+- 🎯 Focused on developing innovative, real-world projects.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Development**
+
+Python | HTML | CSS | JavaScript
+
+**Frameworks & Libraries**
+
+Streamlit | Flask | Django | React
+
+**AI & Machine Learning**
+
+Machine Learning | OpenCV | Face Recognition
+
+**Tools & Platforms**
+
+Git | GitHub | VS Code | Jupyter Notebook
+
+---
+
+### 🌟 Featured Projects
+
+**1. SnapClass – AI Powered Attendance System**
+
+An AI-based attendance management solution designed to simplify classroom attendance using face recognition and voice recognition.
+
+**2. Spoken Answer Oracle – JARVIS AI Assistant**
+
+An interactive voice-based AI assistant that listens to user questions and provides spoken responses.
+
+**3. Smart Face Detector**
+
+A Python and OpenCV-based project focused on face detection.
+
+---
+
+### 📊 My GitHub Journey
+
+Always learning, building, experimenting, and growing as a developer.
+
+---
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and exploring new technologies.
+
+Thanks for visiting my profile! ⭐
+
