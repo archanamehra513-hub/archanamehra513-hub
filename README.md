@@ -66,4 +66,9 @@ Always learning, building, experimenting, and growing as a developer.
 I'm always interested in learning, collaborating, and exploring new technologies.
 
 Thanks for visiting my profile! ⭐
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=archanamehra513-hub&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=archanamehra513-hub&layout=compact&theme=tokyonight&hide_border=true)
 
